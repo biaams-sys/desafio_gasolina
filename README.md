@@ -8,7 +8,7 @@ O **AutoControl** é uma aplicação mobile criada para auxiliar motoristas no a
 
 | Tela Splash | Histórico de Abastecimento | Novo Abastecimento |
 | :---: | :---: | :---: |
-| <img src="flutter_consumo_de_agua/assets/1.png" width="220" alt="Tela Splash"/> | <img src="flutter_consumo_de_agua/assets/2.png" width="220" alt="Tela Home"/> | <img src="flutter_consumo_de_agua/assets/3.png" width="220" alt="Modal de Registro"/> |
+| <img src="flutter_gasolina/assets/1.png" width="220" alt="Tela Splash"/> | <img src="flutter_gasolina/assets/2.png" width="220" alt="Tela Home"/> | <img src="flutter_gasolina/assets/3.png" width="220" alt="Modal de Registro"/> |
 
 ---
 
