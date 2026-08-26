@@ -1,6 +1,6 @@
 #  AutoControl — Gestão de Abastecimento
 
-O **AutoControl** é uma aplicação mobile criada para auxiliar motoristas no acompanhamento de despesas com combustível. O sistema mantém o histórico de abastecimentos, calcula o preço médio por litro pago e descobre a média de consumo do veículo em km/L comparando as edições consecutivas de quilometragem.
+O **AutoControl** é uma aplicação mobile criada para auxiliar motoristas no acompanhamento de despesas com combustível. O sistema mantém o histórico de abastecimentos, calcula o preço médio por litro pago e descobre a média de consumo do veículo em km/L comparando as edições consecutivas de quilometragem. *NOME FICTÍCIO*
 
 ---
 
@@ -49,10 +49,7 @@ desafio/abastecimento/
    git clone [https://github.com/seu-usuario/desafio.git](https://github.com/seu-usuario/desafio.git)
 Acesse a pasta do projeto:
 
-Bash
 cd desafio/abastecimento
-Instale as dependências:
-
 Bash
 flutter pub get
 Execute a aplicação:
